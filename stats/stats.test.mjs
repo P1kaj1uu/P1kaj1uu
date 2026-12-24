@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { streaks } from './streak.mjs';
 import { overviewSvg, range, summarySvg } from './render.mjs';
 import { mergeTraffic } from './traffic.mjs';
 
@@ -46,4 +47,15 @@ test('summary groups languages beyond the top four by byte count', () => {
   assert.match(svg, /A&amp;B 60.0%/);
   assert.match(svg, /其他 10.0%/);
   assert.doesNotMatch(svg, /NaN|undefined/);
+});
+
+test('streak crosses New Year, resets after a gap and allows an unfinished today', () => {
+  const dates = range('2026-01-05', 7);
+  const days = [1, 3, 1, 0, 1, 2, 0].map((contributionCount, i) => ({
+    date: dates[i], contributionCount,
+  }));
+  assert.deepEqual(streaks(days, dates.at(-1)), {
+    total: 8, longest: 3, bestStart: '2025-12-30', bestEnd: '2026-01-01',
+    current: 2, start: '2026-01-03', end: '2026-01-04',
+  });
 });

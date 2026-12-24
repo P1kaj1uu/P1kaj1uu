@@ -33,19 +33,18 @@
 
 ## 📊 GitHub 数据
 
-<p align="center" style="display: flex; gap: 10px; justify-content: center; align-items: stretch;">
+![个人仓库概览，含 Star、Fork、关注者、近 14 天浏览与克隆、下载及语言分布](stats/charts/summary.svg)
 
-  ![个人仓库概览，含 Star、Fork、关注者、近 14 天浏览与克隆、下载及语言分布](stats/charts/summary.svg)
+![个人仓库每日浏览与克隆趋势](stats/charts/overview.svg)
 
-  ![个人仓库每日浏览与克隆趋势](stats/charts/overview.svg)
+<p align="center">
+  <img width="48%" src="https://star-orcin.vercel.app/api?username=P1Kaj1uu&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue&locale=en&hide_border=true&card_width=540&line_height=30&order=1" alt="stats graph"  />
+  <img width="48%" src="https://star-orcin.vercel.app/api/top-langs?username=P1Kaj1uu&locale=en&hide_title=false&layout=compact&card_width=456&langs_count=8&theme=vue&hide_border=true&order=2" alt="languages graph"  />
+</p>
 
-  <img width="48%" src="https://star-orcin.vercel.app/api?username=P1Kaj1uu&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue&locale=en&hide_border=true&order=1" style="object-fit: cover; height: 200px;" alt="stats graph"  />
-  
-  <img width="48%" src="https://star-orcin.vercel.app/api/top-langs?username=P1Kaj1uu&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=vue&hide_border=true&order=2" style="object-fit: cover; height: 200px;" alt="languages graph"  />
-  
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=P1Kaj1uu&theme=dark" alt="P1kaj1uu" style="object-fit: cover; height: 200px;" />
-  
-  <img width="48%" src="https://fabianocouto-activity-graph.vercel.app/graph?username=P1Kaj1uu&bg_color=24292f&color=adbac7&line=adbac7&point=539bf5&area=true&hide_border=true" alt="P1kaj1uu" style="object-fit: cover; height: 200px;" />
+<p align="center">
+  <img width="48%" src="stats/charts/streak.svg" alt="GitHub 总贡献数、当前和最长连续贡献天数" />
+  <img width="48%" src="https://fabianocouto-activity-graph.vercel.app/graph?username=P1Kaj1uu&bg_color=24292f&color=adbac7&line=adbac7&point=539bf5&height=500&area=true&hide_border=true" alt="P1kaj1uu" />
 </p>
 
 <img align="right" height="150" src="https://s1.aigei.com/src/img/gif/74/7453494983ce4f8cac339714ed716314.gif?e=2051020800&token=P7S2Xpzfz11vAkASLTkfHN7Fw-oOZBecqeJaxypL:PxmDq2Quemh2AGmw8NFTnidhJHY="  />

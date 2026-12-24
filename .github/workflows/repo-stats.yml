@@ -19,16 +19,27 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: node --test stats/stats.test.mjs
+      - id: tests
+        run: node --test stats/stats.test.mjs
+      - name: Render contribution streak
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node stats/streak.mjs
+          git add stats/charts/streak.svg
       - name: Collect and render
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        timeout-minutes: 10
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: |
           test -n "$GH_TOKEN" || { echo "::error::Configure STATS_TOKEN first"; exit 1; }
           node stats/collect.mjs
-      - name: Update charts
-        run: |
           git add stats/history.json stats/charts/summary.svg stats/charts/overview.svg
+      - name: Update charts
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: |
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '891523233+github-actions[bot]@users.noreply.github.com'
