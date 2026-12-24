@@ -1,0 +1,36 @@
+name: Repo stats
+
+on:
+  schedule:
+    - cron: '43 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: repo-stats
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node --test stats/stats.test.mjs
+      - name: Collect and render
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          test -n "$GH_TOKEN" || { echo "::error::Configure STATS_TOKEN first"; exit 1; }
+          node stats/collect.mjs
+      - name: Update charts
+        run: |
+          git add stats/history.json stats/charts/summary.svg stats/charts/overview.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '891523233+github-actions[bot]@users.noreply.github.com'
+          git commit -m "更新 GitHub 仓库数据 $(date -u +%F)"
+          git push
