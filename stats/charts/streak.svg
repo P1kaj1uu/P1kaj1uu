@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="225" viewBox="0 0 540 225" role="img" aria-label="Total Contributions: 2,253, Current Streak: 20, Longest Streak: 322">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="225" viewBox="0 0 540 225" role="img" aria-label="Total Contributions: 2,257, Current Streak: 21, Longest Streak: 322">
   <rect x=".5" y=".5" width="539" height="224" rx="5" fill="#151515" stroke="#ddd"/>
   <path d="M180 30V195M360 30V195" stroke="#ddd"/>
   <circle cx="270" cy="80" r="39" fill="none" stroke="#ff9200" stroke-width="5"/>
   <path fill="#ff9200" stroke="#151515" stroke-width="3" d="M270 21c4 12-10 13-5 21 3-1 5-4 6-8 12 11-1 17-5 12-1-1-2-2-3-5-2 7 2 13 8 13 16 0 14-22-1-33Z"/>
   <g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff">
     <g transform="translate(90 0)">
-      <text y="91" font-size="31" font-weight="bold">2,253</text>
+      <text y="91" font-size="31" font-weight="bold">2,257</text>
       <text y="150" font-size="15" font-weight="bold" fill="#fff">Total Contributions</text>
       <text y="180" font-size="11" fill="#bbb">Jan 1, 2021 – Present</text>
     </g>
     <g transform="translate(270 0)">
-      <text y="91" font-size="31" font-weight="bold">20</text>
+      <text y="91" font-size="31" font-weight="bold">21</text>
       <text y="150" font-size="15" font-weight="bold" fill="#ff9200">Current Streak</text>
-      <text y="180" font-size="11" fill="#bbb">Dec 5, 2026 – Dec 24, 2026</text>
+      <text y="180" font-size="11" fill="#bbb">Dec 5, 2026 – Dec 25, 2026</text>
     </g>
     <g transform="translate(450 0)">
       <text y="91" font-size="31" font-weight="bold">322</text>
